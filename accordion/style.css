@@ -1,7 +1,8 @@
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   background: #fafafa;
+  color: #222;
 }
 
 .accordion {
@@ -16,6 +17,11 @@ body {
   margin-bottom: 8px;
   overflow: hidden;
   background: #fff;
+  transition: border-color 0.2s;
+}
+
+.item.open {
+  border-color: #c3d6f2;
 }
 
 .header {
@@ -25,16 +31,30 @@ body {
   border: none;
   text-align: left;
   font-size: 16px;
+  color: #222;
   cursor: pointer;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   font-family: inherit;
+  transition: background 0.2s;
+}
+
+.header:hover {
+  background: #f1f4f8;
+}
+
+.header:focus-visible {
+  outline: 2px solid #4a90d9;
+  outline-offset: -2px;
 }
 
 .header::after {
   content: '+';
+  flex: none;
   font-size: 20px;
+  line-height: 1;
   color: #888;
   transition: transform 0.25s;
 }
@@ -48,10 +68,11 @@ body {
   overflow: hidden;
   transition: max-height 0.3s ease;
   padding: 0 16px;
+  background: #fff;
 }
 
 .item.open .content {
-  max-height: 120px;
+  max-height: 320px;
   padding: 0 16px 14px;
 }
 
@@ -59,5 +80,12 @@ body {
   margin: 0;
   color: #555;
   font-size: 14px;
-  line-height: 1.6;
+  line-height: 1.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .item,
+  .header,
+  .header::after,
+  .content { transition: none; }
 }

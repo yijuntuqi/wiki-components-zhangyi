@@ -9,16 +9,22 @@
 <body>
   <div class="accordion">
     <div class="item open">
-      <button class="header">什么是 iGEM？</button>
-      <div class="content"><p>iGEM 是合成生物学领域的国际竞赛。</p></div>
+      <button class="header" type="button" id="acc-header-1" aria-expanded="true" aria-controls="acc-panel-1">什么是 iGEM？</button>
+      <div class="content" id="acc-panel-1" role="region" aria-labelledby="acc-header-1" aria-hidden="false">
+        <p>iGEM 是合成生物学领域的国际竞赛。</p>
+      </div>
     </div>
     <div class="item">
-      <button class="header">Wiki 组做什么？</button>
-      <div class="content"><p>负责团队网页的制作与成果展示。</p></div>
+      <button class="header" type="button" id="acc-header-2" aria-expanded="false" aria-controls="acc-panel-2">Wiki 组做什么？</button>
+      <div class="content" id="acc-panel-2" role="region" aria-labelledby="acc-header-2" aria-hidden="true">
+        <p>负责团队网页的制作与成果展示。</p>
+      </div>
     </div>
     <div class="item">
-      <button class="header">这次培训目标？</button>
-      <div class="content"><p>走通从代码到线上页面的完整链路。</p></div>
+      <button class="header" type="button" id="acc-header-3" aria-expanded="false" aria-controls="acc-panel-3">这次培训目标？</button>
+      <div class="content" id="acc-panel-3" role="region" aria-labelledby="acc-header-3" aria-hidden="true">
+        <p>走通从代码到线上页面的完整链路。</p>
+      </div>
     </div>
   </div>
 
