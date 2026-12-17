@@ -1,0 +1,61 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #fafafa;
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  width: 200px;
+  padding: 24px 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  text-align: center;
+  overflow: hidden;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+.avatar {
+  font-size: 48px;
+  line-height: 1;
+}
+
+.role {
+  color: #888;
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+
+.quote {
+  max-height: 0;
+  opacity: 0;
+  margin-top: 0;
+  font-style: italic;
+  color: #555;
+  font-size: 14px;
+  transition: max-height 0.35s ease, opacity 0.35s ease, margin 0.35s ease;
+}
+
+.card:hover .quote {
+  max-height: 60px;
+  opacity: 1;
+  margin-top: 12px;
+}
+
+/* 移动端降级：始终显示格言，避免悬浮不可用 */
+@media (hover: none) {
+  .quote {
+    max-height: 60px;
+    opacity: 1;
+    margin-top: 12px;
+  }
+}
